@@ -5,7 +5,7 @@ function FiverrIcon() {
         width: "20px",
         height: "20px",
         borderRadius: "80%",
-        background: "#1dbf73",
+        background: "#ff7a1a",
         color: "#fff",
         display: "flex",
         alignItems: "center",
