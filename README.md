@@ -55,7 +55,7 @@ A modern full-stack portfolio application showcasing my projects, skills, certif
 
 ## 📌 Project Overview
 
-This repository contains Ashwin S's portfolio website. It presents his work as a **Gen AI Engineer focused on LLM applications and RAG**, alongside full-stack development projects, technical skills, certifications and contact information.
+This repository contains Ashwin S's portfolio website. It presents his work as a **Gen AI Engineer focused on LLM applications and RAG**, alongside full-stack development projects, technical skills, certifications and contact information. The site uses a monochrome black-and-white interface with a pointer-responsive connected-node hero background.
 
 Unlike a traditional static portfolio, this application demonstrates practical experience across the complete web-development lifecycle:
 
