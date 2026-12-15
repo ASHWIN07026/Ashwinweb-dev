@@ -6,7 +6,7 @@ const certifications = [
     issuer: "AWS",
     icon: "fab fa-aws",
     badge: "Completed",
-    image: "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=500&h=280&fit=crop",
+    image: "/posters/certificates/aws-cloud-practitioner-essentials.svg",
     link: "https://drive.google.com/file/d/1JbscizDetP3J3RzpZ4n9nnVVrcCcgos-/view?usp=drive_link"
   },
   {
@@ -14,7 +14,7 @@ const certifications = [
     issuer: "IBM SkillsBuild",
     icon: "fas fa-code",
     badge: "Certified",
-    image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&h=280&fit=crop",
+    image: "/posters/certificates/ibm-skillsbuild-web-development.svg",
     link: "https://drive.google.com/file/d/1LBL3J7eLQ6EDg3a6PaW5DnEklTlq5as6/view?usp=drive_link"
   },
   {
@@ -22,7 +22,7 @@ const certifications = [
     issuer: "Infosys",
     icon: "fas fa-laptop-code",
     badge: "Completed",
-    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=280&fit=crop",
+    image: "/posters/certificates/tamizhan-skills-internship.svg",
     link: "https://drive.google.com/file/d/1dJWNmH3xQdQit4lrsH1Ewxz2RRuddm6E/view?usp=drive_link"
   },
   {
@@ -30,7 +30,7 @@ const certifications = [
     issuer: "TCS iON",
     icon: "fas fa-certificate",
     badge: "Completed",
-    image: "https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?w=500&h=280&fit=crop",
+    image: "/posters/certificates/tcs-ion-career-edge.svg",
     link: "https://drive.google.com/file/d/1u7J7nsdFEygv5gdaKGtWXys6h56wxSqI/view?usp=drive_link"
   },
   {
@@ -38,7 +38,7 @@ const certifications = [
     issuer: "GUVI",
     icon: "fab fa-python",
     badge: "Certified",
-    image: "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=500&h=280&fit=crop",
+    image: "/posters/certificates/python-programming-guvi.svg",
     link: "https://drive.google.com/file/d/1PCf6G3HrOyfK2AnEJrgwyeXJIOJQ50UC/view?usp=drive_link"
   },
   {
@@ -46,7 +46,7 @@ const certifications = [
     issuer: "Jaishriram Engineer College",
     icon: "fas fa-bug",
     badge: "Certified",
-    image: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=500&h=280&fit=crop",
+    image: "/posters/certificates/code-debugger.svg",
     link: "https://drive.google.com/file/d/1jvTnKjizeg9DYE13iUqEwX3D14cEEjHw/view?usp=drive_link"
   },
   {
@@ -54,7 +54,7 @@ const certifications = [
     issuer: "Tamizhan Skills",
     icon: "fas fa-lightbulb",
     badge: "Certified",
-    image: "https://images.unsplash.com/photo-1512758017271-d7b84c2113f1?w=500&h=280&fit=crop",
+    image: "/posters/certificates/ideathon-tamizhan-skills.svg",
     link: "https://drive.google.com/file/d/173lzzoNajjtVByP5rW6Czw7VTjGsm24p/view?usp=drive_link"
   },
   {
@@ -62,7 +62,7 @@ const certifications = [
     issuer: "Dhanalakshmi Srinivasan Engineering College",
     icon: "fas fa-code",
     badge: "Certified",
-    image: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=500&h=280&fit=crop",
+    image: "/posters/certificates/hackathon-dhanalakshmi-srinivasan.svg",
     link: "https://drive.google.com/file/d/1nV8qy_qzWHcNijBrlWTHWAGRnDohZvIB/view?usp=drive_link"
   },
   {
@@ -70,7 +70,7 @@ const certifications = [
     issuer: "Hackathon",
     icon: "fas fa-robot",
     badge: "Certified",
-    image: "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=500&h=280&fit=crop",
+    image: "/posters/certificates/ai-autonomous-smartcity-hackathon-2026.svg",
     link: "https://drive.google.com/file/d/1dYDKtDPfoFQKt_AwQfSjpZSt-r1sjzW7/view?usp=drive_link"
   },
   {
@@ -78,7 +78,7 @@ const certifications = [
     issuer: "Novitech LTD",
     icon: "fas fa-laptop-code",
     badge: "Completed",
-    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500&h=280&fit=crop",
+    image: "/posters/certificates/full-stack-development-internship.svg",
     link: "https://drive.google.com/file/d/1PUgkCraO1JOxhWtPomrQEP0Y5cY8Alwa/view?usp=drive_link"
   },
   {
@@ -86,7 +86,7 @@ const certifications = [
     issuer: "KPR Institute of Engineering and Technology",
     icon: "fas fa-trophy",
     badge: "Completed",
-    image: "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=500&h=280&fit=crop",
+    image: "/posters/certificates/hackathon-kpr-institute.svg",
     link: "https://drive.google.com/file/d/1LkD1Da2sSRJBRKPRF_n-RiI3id7b6Mp0/view?usp=drive_link"
   },
   {
@@ -94,7 +94,7 @@ const certifications = [
     issuer: "HackerRank",
     icon: "fas fa-server",
     badge: "Completed",
-    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=500&h=280&fit=crop",
+    image: "/posters/certificates/rest-api-intermediate.svg",
     link: "https://www.hackerrank.com/certificates/iframe/339cf1c9e2d7"
   },
   {
@@ -102,7 +102,7 @@ const certifications = [
     issuer: "HackerRank",
     icon: "fas fa-database",
     badge: "Completed",
-    image: "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=500&h=280&fit=crop",
+    image: "/posters/certificates/sql-advanced.svg",
     link: "https://www.hackerrank.com/certificates/iframe/395f1ff9e6e7"
   },
   {
@@ -110,7 +110,7 @@ const certifications = [
     issuer: "HackerRank",
     icon: "fas fa-laptop-code",
     badge: "Completed",
-    image: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=500&h=280&fit=crop",
+    image: "/posters/certificates/software-engineer-intern.svg",
     link: "https://www.hackerrank.com/certificates/iframe/3c02689b60b2"
   }
 ];

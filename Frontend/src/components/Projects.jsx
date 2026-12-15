@@ -14,6 +14,21 @@ const PROJECT_IMAGES = {
   "weather.site": "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=500&h=280&fit=crop",
 };
 
+const PROJECT_POSTERS = {
+  "document-ai-pro": "/posters/projects/documentai-pro.svg",
+  "ai-malware-detection": "/posters/projects/ai-malware-detection.svg",
+  "agrivision": "/posters/projects/agrivision.svg",
+  "smart-civic-ai": "/posters/projects/smart-civic-ai.svg",
+  "deep-space-ai-assistant": "/posters/projects/deep-space-station-9-ai-assistant.svg",
+  "ashwin-ai-portfolio": "/posters/projects/ashwin-ai-portfolio.svg",
+  "careertrack-mern": "/posters/projects/careertrack-mern.svg",
+  "ashwinweb-dev": "/posters/projects/ashwinweb-dev.svg",
+  "employeehub-mean": "/posters/projects/employeehub-mean.svg",
+  "kisansetu-ai": "/posters/projects/kisansetu-ai.svg",
+  "krishisetu-ai": "/posters/projects/krishisetu-ai.svg",
+  "agrovision-ai": "/posters/projects/agrovision-ai.svg",
+};
+
 const FEATURED_AI_PROJECTS = [
   {
     repo: "DocumentAI-Pro",
@@ -24,7 +39,7 @@ const FEATURED_AI_PROJECTS = [
     demo: null,
     status: "active",
     tech: ["Python", "FastAPI", "Embeddings", "Semantic Search"],
-    image: PROJECT_IMAGES.detail,
+    image: PROJECT_POSTERS["document-ai-pro"],
   },
   {
     repo: "AI-Malware-Detection",
@@ -35,7 +50,7 @@ const FEATURED_AI_PROJECTS = [
     demo: "https://ai-malware-detection-one.vercel.app",
     status: "live",
     tech: ["Python", "LightGBM", "FastAPI", "React"],
-    image: PROJECT_IMAGES["ai-comment-filter"],
+    image: PROJECT_POSTERS["ai-malware-detection"],
   },
   {
     repo: "Agrivision",
@@ -46,7 +61,7 @@ const FEATURED_AI_PROJECTS = [
     demo: "https://agrivision-6o2f.onrender.com",
     status: "live",
     tech: ["Python", "Computer Vision", "Machine Learning", "FastAPI"],
-    image: PROJECT_IMAGES["smart-civic-ai"],
+    image: PROJECT_POSTERS["agrivision"],
   },
   {
     repo: "smart-civic-ai",
@@ -57,7 +72,7 @@ const FEATURED_AI_PROJECTS = [
     demo: null,
     status: "active",
     tech: ["React", "Computer Vision", "NLP", "Node.js"],
-    image: PROJECT_IMAGES["smart-civic-ai"],
+    image: PROJECT_POSTERS["smart-civic-ai"],
   },
   {
     repo: "Deep-Space-Station-9-AI-Assistant",
@@ -68,7 +83,7 @@ const FEATURED_AI_PROJECTS = [
     demo: null,
     status: "active",
     tech: ["Python", "NLP", "TF-IDF", "scikit-learn"],
-    image: PROJECT_IMAGES.detail,
+    image: PROJECT_POSTERS["deep-space-station-9-ai-assistant"],
   },
 ];
 
@@ -124,7 +139,7 @@ function Projects() {
           .filter((repo) => !repo.fork && !repo.private)
           .map((repo) => {
             const key = repo.name.toLowerCase();
-            const image = PROJECT_IMAGES[key] || getFallbackImage(repo.name);
+            const image = PROJECT_POSTERS[key] || PROJECT_IMAGES[key] || getFallbackImage(repo.name);
             return {
               id: repo.id,
               title: repo.name.replace(/[-_]/g, " "),
