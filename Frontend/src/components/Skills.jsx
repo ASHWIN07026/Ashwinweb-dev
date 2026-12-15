@@ -50,9 +50,9 @@ function Skills() {
 
   const langChainSVG = (
     <svg width="38" height="38" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect width="40" height="40" rx="8" fill="#1C3C5E"/>
-      <path d="M8 20 Q14 12 20 20 Q26 28 32 20" stroke="#38BDF8" strokeWidth="2.5" fill="none" strokeLinecap="round"/>
-      <path d="M8 24 Q14 16 20 24 Q26 32 32 24" stroke="#60A5FA" strokeWidth="1.5" fill="none" strokeLinecap="round" opacity="0.6"/>
+      <rect width="40" height="40" rx="8" fill="#111111"/>
+      <path d="M8 20 Q14 12 20 20 Q26 28 32 20" stroke="#ff7a1a" strokeWidth="2.5" fill="none" strokeLinecap="round"/>
+      <path d="M8 24 Q14 16 20 24 Q26 32 32 24" stroke="#ffffff" strokeWidth="1.5" fill="none" strokeLinecap="round" opacity="0.6"/>
     </svg>
   );
 
