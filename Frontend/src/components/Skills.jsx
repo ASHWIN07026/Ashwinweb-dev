@@ -1,5 +1,18 @@
 function Skills() {
   const skills = [
+    { name: "Python", level: "Focus", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
+    { name: "LLM Applications", level: "Focus", logo: null },
+    { name: "RAG", level: "Focus", logo: null },
+    { name: "Prompt Engineering", level: "Focus", logo: null },
+    { name: "Embeddings", level: "Focus", logo: null },
+    { name: "Semantic Search", level: "Focus", logo: null },
+    { name: "OpenAI", level: "Focus", logo: null },
+    { name: "Gemini", level: "Focus", logo: null },
+    { name: "LLaMA 3", level: "Focus", logo: null },
+    { name: "FastAPI", level: "Focus", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" },
+    { name: "LangChain", level: "Focus", logo: null },
+    { name: "Hugging Face", level: "Focus", logo: null },
+    { name: "NLP", level: "Focus", logo: null },
     { name: "HTML",         level: "Advanced",     logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" },
     { name: "CSS",          level: "Advanced",     logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" },
     { name: "JavaScript",   level: "Advanced",     logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
@@ -8,7 +21,6 @@ function Skills() {
     { name: "Next.js",      level: "Intermediate", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" },
     { name: "Node.js",      level: "Advanced",     logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" },
     { name: "Express.js",   level: "Intermediate", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" },
-    { name: "Python",       level: "Intermediate", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
     { name: "Java",         level: "Intermediate",     logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" },
     { name: "Pandas",       level: "Intermediate", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" },
     { name: "MongoDB",      level: "Intermediate", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" },
@@ -19,16 +31,9 @@ function Skills() {
     { name: "Docker",       level: "Intermediate", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" },
     { name: "Kubernetes",   level: "Intermediate", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" },
     { name: "TensorFlow",   level: "Intermediate", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" },
-    { name: "FastAPI",      level: "Intermediate", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" },
     { name: "Redis",        level: "Intermediate", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" },
     { name: "Tailwind CSS", level: "Advanced",     logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" },
     { name: "Linux",        level: "Intermediate", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" },
-    // OpenAI — rendered as inline SVG (no devicon entry)
-    { name: "OpenAI",       level: "Intermediate", logo: null },
-    // Hugging Face — inline SVG
-    { name: "Hugging Face", level: "Intermediate", logo: null },
-    // LangChain — inline SVG
-    { name: "LangChain",    level: "Intermediate", logo: null },
   ];
 
   const openAISVG = (
@@ -83,8 +88,8 @@ function Skills() {
         }
 
         .skill-card:hover {
-          border-color: rgba(0, 229, 255, 0.35);
-          background: rgba(0, 229, 255, 0.04);
+          border-color: rgba(255, 122, 26, 0.45);
+          background: rgba(255, 122, 26, 0.06);
           transform: translateY(-3px);
         }
 
@@ -129,21 +134,32 @@ function Skills() {
         }
 
         .skill-level.advanced {
-          background: rgba(29, 191, 115, 0.15);
-          color: #1dbf73;
+          background: rgba(255, 122, 26, 0.12);
+          color: #ff7a1a;
+        }
+
+        .skill-level.focus {
+          background: rgba(255, 122, 26, 0.12);
+          color: #ff9a4a;
+          border: 1px solid rgba(255, 122, 26, 0.32);
         }
 
         .skill-level.intermediate {
-          background: rgba(0, 229, 255, 0.1);
-          color: #00e5ff;
+          background: rgba(255, 255, 255, 0.06);
+          color: #e8e8e8;
+        }
+
+        .skill-logo-wrap i {
+          color: var(--accent);
+          font-size: 26px;
         }
       `}</style>
 
       <section id="skills">
         <div className="container">
           <div className="section-title">
-            <h2>Skills & Technologies</h2>
-            <p>Technologies I work with to bring ideas to life</p>
+            <h2>AI Engineering Skills</h2>
+            <p>LLM applications, retrieval systems, machine learning, and the full-stack tools behind them</p>
           </div>
 
           <div className="skills-grid">
@@ -157,11 +173,11 @@ function Skills() {
                       className={needsDarkInvert.includes(skill.name) ? "dark-invert" : ""}
                     />
                   ) : (
-                    inlineSVGs[skill.name]
+                    inlineSVGs[skill.name] || <i className="fas fa-brain" aria-hidden="true" />
                   )}
                 </div>
                 <div className="skill-name">{skill.name}</div>
-                <div className={`skill-level ${skill.level === "Advanced" ? "advanced" : "intermediate"}`}>
+                <div className={`skill-level ${skill.level === "Focus" ? "focus" : skill.level === "Advanced" ? "advanced" : "intermediate"}`}>
                   {skill.level}
                 </div>
               </div>
