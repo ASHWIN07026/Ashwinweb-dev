@@ -9,15 +9,15 @@ A modern full-stack portfolio application showcasing my projects, skills, certif
 <br/>
 
 <a href="https://ashwinweb-dev.vercel.app">
-<img src="https://img.shields.io/badge-LIVE_DEMO-Visit_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 <a href="https://github.com/ASHWIN07026">
-<img src="https://img.shields.io/badge-GITHUB-ASHWIN07026-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-ASHWIN07026-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/ashwin-s-650b48329">
-<img src="https://img.shields.io/badge-LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 </div>
@@ -264,7 +264,6 @@ Email     → EmailJS
 │  • Certifications              │
 │  • Achievements                 │
 │  • Contact                      │
-│  • Footer                       │
 └────────────────┬────────────────┘
                  │
                  │ REST API
@@ -290,7 +289,7 @@ Email     → EmailJS
 
 ---
 
-## 🔗 Contact Form Flow
+# 🔗 Contact Form Flow
 
 ```text
 Visitor
@@ -317,7 +316,7 @@ This flow demonstrates **frontend-to-backend communication, API handling, databa
 
 ---
 
-## 📁 Project Structure
+# 📁 Project Structure
 
 ```text
 Ashwinweb-dev/
@@ -454,6 +453,7 @@ Then start the server:
 npm start
 ```
 
+
 # Environment Variables
 
 # Supabase
@@ -465,6 +465,7 @@ SUPABASE_KEY=your_supabase_key
 PORT=5000
 
 ---
+
 
 # 🛡️ Security Notes
 
