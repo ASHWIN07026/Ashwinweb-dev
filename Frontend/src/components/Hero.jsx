@@ -25,15 +25,15 @@ function Hero() {
     <section id="home" className="hero">
       <div className="container">
         <div className="hero-content">
-        <span className="hero-badge">Open to Full Stack &amp; AI roles</span>
+        <span className="hero-badge">Open to Generative AI &amp; Full Stack roles</span>
           <h1>Hi, I'm Ashwin S</h1>
 
-          <h2>AI & Data Science Enthusiast</h2>
+          <h2>Generative AI Engineer</h2>
 
           <p>
-            AI Engineer | Critical Thinker | Full Stack Developer
+            LLM Applications | RAG | AI Engineer | Full Stack Developer
             <br />
-            Building Intelligent Applications • Cloud Computing Enthusiast
+            Building intelligent applications with Python, FastAPI, and modern LLMs
           </p>
 
           <div className="hero-buttons">
