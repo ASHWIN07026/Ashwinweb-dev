@@ -14,6 +14,64 @@ const PROJECT_IMAGES = {
   "weather.site": "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=500&h=280&fit=crop",
 };
 
+const FEATURED_AI_PROJECTS = [
+  {
+    repo: "DocumentAI-Pro",
+    id: "document-ai-pro",
+    title: "DocumentAI Pro",
+    description: "Ask questions about long PDFs, summarize documents, and retrieve relevant information with embeddings and semantic search.",
+    github: "https://github.com/ASHWIN07026/DocumentAI-Pro",
+    demo: null,
+    status: "active",
+    tech: ["Python", "FastAPI", "Embeddings", "Semantic Search"],
+    image: PROJECT_IMAGES.detail,
+  },
+  {
+    repo: "AI-Malware-Detection",
+    id: "ai-malware-detection",
+    title: "AI Malware Detection",
+    description: "Classifies Windows PE files as malware or benign using LightGBM, with scan history, risk levels, and downloadable reports.",
+    github: "https://github.com/ASHWIN07026/AI-Malware-Detection",
+    demo: "https://ai-malware-detection-one.vercel.app",
+    status: "live",
+    tech: ["Python", "LightGBM", "FastAPI", "React"],
+    image: PROJECT_IMAGES["ai-comment-filter"],
+  },
+  {
+    repo: "Agrivision",
+    id: "agrivision",
+    title: "AgriVision",
+    description: "AI agriculture platform for crop disease detection, yield estimation, and data-informed market intelligence.",
+    github: "https://github.com/ASHWIN07026/Agrivision",
+    demo: "https://agrivision-6o2f.onrender.com",
+    status: "live",
+    tech: ["Python", "Computer Vision", "Machine Learning", "FastAPI"],
+    image: PROJECT_IMAGES["smart-civic-ai"],
+  },
+  {
+    repo: "smart-civic-ai",
+    id: "smart-civic-ai",
+    title: "Smart Civic AI",
+    description: "Civic issue reporting platform that classifies reports with computer vision and NLP, routes them to departments, and tracks resolution.",
+    github: "https://github.com/ASHWIN07026/smart-civic-ai",
+    demo: null,
+    status: "active",
+    tech: ["React", "Computer Vision", "NLP", "Node.js"],
+    image: PROJECT_IMAGES["smart-civic-ai"],
+  },
+  {
+    repo: "Deep-Space-Station-9-AI-Assistant",
+    id: "deep-space-ai-assistant",
+    title: "Deep Space Station 9 AI Assistant",
+    description: "Offline FAQ assistant that matches astronaut operations questions with TF-IDF and cosine similarity.",
+    github: "https://github.com/ASHWIN07026/Deep-Space-Station-9-AI-Assistant",
+    demo: null,
+    status: "active",
+    tech: ["Python", "NLP", "TF-IDF", "scikit-learn"],
+    image: PROJECT_IMAGES.detail,
+  },
+];
+
 const getFallbackImage = (repoName) => {
   const name = repoName.toLowerCase();
   if (name.includes("food") || name.includes("order") || name.includes("deliver"))
@@ -61,6 +119,7 @@ function Projects() {
       try {
         const response = await fetch("https://api.github.com/users/ASHWIN07026/repos?sort=updated&per_page=12");
         const repos = await response.json();
+        const featuredNames = new Set(FEATURED_AI_PROJECTS.map((project) => project.repo.toLowerCase()));
         const githubProjects = repos
           .filter((repo) => !repo.fork && !repo.private)
           .map((repo) => {
@@ -77,8 +136,18 @@ function Projects() {
               image,
             };
           });
-        if (isMounted) { setProjects(githubProjects); setLoading(false); }
-      } catch (error) { console.error(error); setLoading(false); }
+        if (isMounted) {
+          const otherProjects = githubProjects.filter((project) => !featuredNames.has(project.title.replace(/ /g, "-").toLowerCase()));
+          setProjects([...FEATURED_AI_PROJECTS, ...otherProjects].slice(0, 12));
+          setLoading(false);
+        }
+      } catch (error) {
+        console.error(error);
+        if (isMounted) {
+          setProjects(FEATURED_AI_PROJECTS);
+          setLoading(false);
+        }
+      }
     };
     loadProjects();
     return () => { isMounted = false; };
@@ -278,16 +347,16 @@ function Projects() {
       <section id="projects">
         <div className="container">
           <div className="section-title">
-            <h2>Featured Projects</h2>
-            <p>Showcasing my latest work and innovations</p>
+            <h2>AI &amp; GenAI Projects</h2>
+            <p>LLM applications, retrieval systems, and applied machine learning projects</p>
           </div>
 
           <div className="project-scroll-buttons">
-            <button onClick={scrollLeft} title="Previous"><i className="fas fa-arrow-left"></i></button>
-            <button onClick={scrollRight} title="Next"><i className="fas fa-arrow-right"></i></button>
+            <button onClick={scrollLeft} title="Previous" aria-label="Previous projects"><i className="fas fa-arrow-left"></i></button>
+            <button onClick={scrollRight} title="Next" aria-label="Next projects"><i className="fas fa-arrow-right"></i></button>
           </div>
 
-          <div className="projects-slider" ref={scrollRef}>
+          <div className="projects-slider" ref={scrollRef} aria-label="Featured AI projects">
             {projects.map((project) => (
               <div key={project.id} className="project-card">
                 <div className="project-image">
