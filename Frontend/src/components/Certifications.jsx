@@ -149,7 +149,7 @@ function Certifications() {
         }
         #certifications .section-title { text-align: center; margin-bottom: 40px; }
         #certifications .section-title h2 {
-          font-size: 2rem; color: #00e5ff;
+          font-size: 2rem; color: #ff7a1a;
           font-weight: 700; margin-bottom: 10px;
         }
         #certifications .section-title p { color: #a0a0a0; font-size: 1rem; }
@@ -160,16 +160,16 @@ function Certifications() {
         }
         .cert-scroll-buttons button {
           width: 44px; height: 44px; border-radius: 50%;
-          border: 1.5px solid rgba(0, 229, 255, 0.5);
-          background: rgba(0, 229, 255, 0.08);
-          color: #00e5ff; font-size: 1rem; cursor: pointer;
+          border: 1.5px solid rgba(255, 122, 26, 0.5);
+          background: rgba(255, 122, 26, 0.08);
+          color: #ff7a1a; font-size: 1rem; cursor: pointer;
           display: flex; align-items: center; justify-content: center;
           transition: all 0.3s ease;
         }
         .cert-scroll-buttons button:hover {
-          background: rgba(0, 229, 255, 0.2);
-          border-color: #00e5ff;
-          box-shadow: 0 0 14px rgba(0, 229, 255, 0.3);
+          background: rgba(255, 122, 26, 0.2);
+          border-color: #ff7a1a;
+          box-shadow: 0 0 14px rgba(255, 122, 26, 0.3);
           transform: scale(1.08);
         }
 
@@ -183,15 +183,15 @@ function Certifications() {
         .cert-card {
           min-width: 300px; max-width: 300px;
           background: rgba(255, 255, 255, 0.03);
-          border: 1px solid rgba(0, 229, 255, 0.15);
+          border: 1px solid rgba(255, 122, 26, 0.15);
           border-radius: 16px; overflow: hidden;
           flex-shrink: 0; text-decoration: none; display: block;
           transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
         }
         .cert-card:hover {
           transform: translateY(-6px);
-          border-color: rgba(0, 229, 255, 0.4);
-          box-shadow: 0 8px 30px rgba(0, 229, 255, 0.12);
+          border-color: rgba(255, 122, 26, 0.4);
+          box-shadow: 0 8px 30px rgba(255, 122, 26, 0.12);
         }
 
         .cert-image { width: 100%; height: 170px; overflow: hidden; }
@@ -208,22 +208,22 @@ function Certifications() {
         }
         .cert-icon-wrap {
           width: 38px; height: 38px; border-radius: 10px;
-          background: rgba(0, 229, 255, 0.1);
-          border: 1px solid rgba(0, 229, 255, 0.3);
+          background: rgba(255, 122, 26, 0.1);
+          border: 1px solid rgba(255, 122, 26, 0.3);
           display: flex; align-items: center; justify-content: center;
-          color: #00e5ff; font-size: 1rem; flex-shrink: 0;
+          color: #ff7a1a; font-size: 1rem; flex-shrink: 0;
         }
         .cert-badge {
           font-size: 0.65rem; font-weight: 700;
           letter-spacing: 1px; text-transform: uppercase;
           padding: 3px 10px; border-radius: 20px;
-          background: rgba(0, 229, 255, 0.1);
-          color: #00e5ff; border: 1px solid rgba(0, 229, 255, 0.3);
+          background: rgba(255, 122, 26, 0.1);
+          color: #ff7a1a; border: 1px solid rgba(255, 122, 26, 0.3);
           white-space: nowrap;
         }
         .cert-badge.completed {
-          background: rgba(0, 229, 100, 0.1);
-          color: #00e564; border-color: rgba(0, 229, 100, 0.3);
+          background: rgba(255, 122, 26, 0.1);
+          color: #ff7a1a; border-color: rgba(255, 122, 26, 0.3);
         }
         .cert-title {
           font-size: 0.95rem; font-weight: 700;
@@ -236,12 +236,12 @@ function Certifications() {
         .cert-issuer::before {
           content: ""; display: inline-block;
           width: 6px; height: 6px; border-radius: 50%;
-          background: #00e5ff; flex-shrink: 0;
+          background: #ff7a1a; flex-shrink: 0;
         }
         .cert-view {
           display: inline-flex; align-items: center; gap: 6px;
           margin-top: 12px; font-size: 0.75rem; font-weight: 600;
-          color: #00e5ff; letter-spacing: 0.5px;
+          color: #ff7a1a; letter-spacing: 0.5px;
           text-transform: uppercase; opacity: 0.7; transition: opacity 0.2s;
         }
         .cert-card:hover .cert-view { opacity: 1; }
