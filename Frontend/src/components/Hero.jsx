@@ -23,6 +23,7 @@ function FiverrIcon() {
 function Hero() {
   const moveNetwork = (event) => {
     if (event.pointerType && event.pointerType !== "mouse") return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
     const bounds = event.currentTarget.getBoundingClientRect();
     const x = (event.clientX - bounds.left) / bounds.width - 0.5;
