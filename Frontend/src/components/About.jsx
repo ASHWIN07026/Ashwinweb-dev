@@ -38,8 +38,8 @@ function About() {
 
           <div className="about-image">
             <img
-              src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=400&h=500&fit=crop"
-              alt="Ashwin S working on AI projects"
+              src="/Profile.png"
+              alt="Ashwin S"
             />
           </div>
         </div>

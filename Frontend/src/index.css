@@ -463,13 +463,6 @@ section {
   transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 
-.hero-image img,
-.about-image img,
-.project-image img,
-.cert-image img {
-  filter: grayscale(1);
-}
-
 .hero-image img:hover {
   transform: scale(1.04);
   box-shadow: 0 0 60px rgba(255,255,255,.45);

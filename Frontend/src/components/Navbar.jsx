@@ -123,6 +123,15 @@ function Navbar() {
             <li><a href="#certifications" onClick={closeMenu}>Certifications</a></li>
             <li><a href="#projects"       onClick={closeMenu}>Projects</a></li>
             <li><a href="#contact"        onClick={closeMenu}>Contact</a></li>
+            <li><a
+              href="https://drive.google.com/file/d/1caix0rlT6KY7Z9mOiIXio1Q_zVQJBd3R/view?usp=drive_link"
+              className="nav-resume"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={closeMenu}
+            >
+              Resume ↗
+            </a></li>
           </ul>
 
         </div>

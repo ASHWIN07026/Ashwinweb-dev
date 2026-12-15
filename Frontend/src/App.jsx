@@ -14,11 +14,13 @@ function App() {
 
     event.currentTarget.style.setProperty("--cursor-x", event.clientX + "px");
     event.currentTarget.style.setProperty("--cursor-y", event.clientY + "px");
+    event.currentTarget.style.setProperty("--mini-visible", "1");
   };
 
   const resetCursor = (event) => {
     event.currentTarget.style.setProperty("--cursor-x", "50vw");
     event.currentTarget.style.setProperty("--cursor-y", "36vh");
+    event.currentTarget.style.setProperty("--mini-visible", "0");
   };
 
   return (
@@ -31,6 +33,12 @@ function App() {
       <Projects />
       <Contact />
       <Footer />
+      <div className="cursor-mini" aria-hidden="true">
+        <span className="cursor-mini-avatar">
+          <img src="/Profile.png" alt="" />
+        </span>
+        <span className="cursor-mini-label">mini Ashwin</span>
+      </div>
     </div>
   );
 }
