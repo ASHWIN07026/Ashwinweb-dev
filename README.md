@@ -55,7 +55,7 @@ A modern full-stack portfolio application showcasing my projects, skills, certif
 
 ## 📌 Project Overview
 
-This project is a **full-stack developer portfolio platform** designed to present my technical skills, projects, certifications, achievements and contact information through a professional and interactive web application.
+This repository contains Ashwin S's portfolio website. It presents his work as a **Gen AI Engineer focused on LLM applications and RAG**, alongside full-stack development projects, technical skills, certifications and contact information.
 
 Unlike a traditional static portfolio, this application demonstrates practical experience across the complete web-development lifecycle:
 
@@ -456,13 +456,13 @@ npm start
 
 # Environment Variables
 
-# Supabase
+Configure these values in a local `.env` file for the backend. Keep real credentials out of Git.
+
+```env
 SUPABASE_URL=your_supabase_project_url
-
 SUPABASE_KEY=your_supabase_key
-
-# Server
 PORT=5000
+```
 
 ---
 
@@ -505,6 +505,8 @@ Do not publish credentials that should remain private.
 ## ▲ Frontend — Vercel
 
 The React frontend is deployed using **Vercel**.
+
+For a Vercel project connected to this repository, set **Root Directory** to `Frontend`. Use `npm install` for installation, `npm run build` for the build command and `dist` for the output directory. A project rooted at the repository level will not find the frontend's local `vite` command.
 
 ### Live Application
 
