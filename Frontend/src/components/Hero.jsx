@@ -5,7 +5,7 @@ function FiverrIcon() {
         width: "20px",
         height: "20px",
         borderRadius: "50%",
-        background: "#ffffff",
+        background: "#ff7a1a",
         color: "#fff",
         display: "flex",
         alignItems: "center",
@@ -93,7 +93,7 @@ function Hero() {
             <a href="#projects" className="btn btn-primary">View My Work</a>
             <a href="#contact" className="btn btn-secondary">Get In Touch</a>
             <a
-              href="https://drive.google.com/file/d/16HZTUPG1Qw5wt2iOO7KxHIkMQZ2y8894/view?usp=sharing"
+              href="https://drive.google.com/file/d/1caix0rlT6KY7Z9mOiIXio1Q_zVQJBd3R/view?usp=sharing"
               className="btn btn-tertiary"
               target="_blank"
               rel="noopener noreferrer"
