@@ -4,22 +4,20 @@ function About() {
       <div className="container">
         <div className="section-title">
           <h2>About Me</h2>
-          <p>Get to know more about my journey and passion for technology</p>
+          <p>Gen AI engineering, retrieval systems, and practical software</p>
         </div>
 
         <div className="about-content">
           <div className="about-text">
             <h3>Hello! I'm Ashwin S</h3>
             <p>
-              I'm a third-year AI and Data Science student with a passion for building practical solutions using technology.
-              I enjoy creating smart, AI-powered tools along with strong backend systems that make them work.
+              I'm a B.Tech Artificial Intelligence and Data Science student graduating in 2027, focused on building useful Generative AI applications. I work with Python, FastAPI, LLM APIs, prompt engineering, embeddings, semantic search, and RAG patterns.
             </p>
             <p>
-              My passion lies in always being ready to take on real-world problems and deliver scalable solutions with the help of AI.
-              My focus is on using coding and automation to make a meaningful impact.
+              I connect AI features to complete products: document question-answering, resume screening, applied machine learning, and responsive interfaces backed by APIs and databases.
             </p>
             <p>
-              🌐 Code Locally, Impact Globally
+              Gen AI Engineer · LLM Applications · RAG
             </p>
 
             <div className="about-stats">
