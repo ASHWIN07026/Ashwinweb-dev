@@ -1,22 +1,3 @@
-import {
-  FaBrain,
-  FaRobot,
-  FaMagic,
-  FaProjectDiagram,
-  FaVectorSquare,
-  FaSearch,
-  FaStar,
-  FaLink,
-  FaMicrochip,
-  FaLanguage,
-  FaEye,
-  FaChartBar,
-  FaMobileAlt,
-  FaTree,
-  FaFilter,
-  FaCode,
-} from "react-icons/fa";
-
 const skillGroups = [
   {
     title: "Generative AI",
@@ -66,23 +47,23 @@ const skillGroups = [
   },
 ];
 
-const skillIcons = {
-  "LLM Applications": FaRobot,
-  RAG: FaProjectDiagram,
-  "Prompt Engineering": FaMagic,
-  Embeddings: FaVectorSquare,
-  "Semantic Search": FaSearch,
-  OpenAI: FaBrain,
-  Gemini: FaStar,
-  LangChain: FaLink,
-  "Hugging Face": FaMicrochip,
-  NLP: FaLanguage,
-  "Computer Vision": FaEye,
-  LightGBM: FaChartBar,
-  MobileNetV2: FaMobileAlt,
-  "Random Forest": FaTree,
-  "TF-IDF": FaFilter,
-  "Cosine Similarity": FaProjectDiagram,
+const skillFallbacks = {
+  "LLM Applications": "AI",
+  RAG: "RAG",
+  "Prompt Engineering": "✳",
+  Embeddings: "EM",
+  "Semantic Search": "⌕",
+  OpenAI: "◎",
+  Gemini: "✦",
+  LangChain: "LC",
+  "Hugging Face": "🤗",
+  NLP: "NLP",
+  "Computer Vision": "CV",
+  LightGBM: "LGBM",
+  MobileNetV2: "M",
+  "Random Forest": "RF",
+  "TF-IDF": "TF",
+  "Cosine Similarity": "∠",
 };
 
 function Skills() {
@@ -106,10 +87,7 @@ function Skills() {
                         <img src={`https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${skill.logo}`} alt="" loading="lazy" />
                       ) : (
                         <span className="skill-logo-fallback" aria-hidden="true">
-                          {(() => {
-                            const SkillIcon = skillIcons[skill.name] || FaCode;
-                            return <SkillIcon />;
-                          })()}
+                          {skillFallbacks[skill.name] || "AI"}
                         </span>
                       )}
                     </span>
