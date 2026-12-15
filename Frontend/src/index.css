@@ -17,22 +17,44 @@
   --secondary-bg:  #0d0d0d;
   --card-bg:       rgba(18, 18, 18, 0.80);
 
-  --accent:        #ffffff;
-  --accent-hover:  #d6d6d6;
-  --success:       #c8c8c8;
-  --warning:       #a8a8a8;
+  --accent:        #ff7a1a;
+  --accent-hover:  #ff9a4a;
+  --success:       #ff7a1a;
+  --warning:       #f0f0f0;
 
   --text-primary:   #ffffff;
   --text-secondary: #cfcfcf;
   --text-muted:     #888888;
 
   --border:        rgba(255, 255, 255, 0.08);
-  --border-accent: rgba(255, 255, 255, 0.25);
+  --border-accent: rgba(255, 122, 26, 0.3);
 
   --nav-h: 68px;        /* navbar height — used everywhere */
   --radius: 16px;
   --radius-sm: 10px;
   --radius-xs: 8px;
+}
+
+
+.portfolio-shell {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+}
+
+.portfolio-shell::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(520px circle at var(--cursor-x, 50vw) var(--cursor-y, 36vh), rgba(255, 122, 26, .11), transparent 68%),
+    linear-gradient(180deg, rgba(255, 122, 26, .035), transparent 38%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-shell::before { background: none; }
 }
 
 /* ─────────────────────────────────────────
@@ -312,8 +334,8 @@ section {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 18% 35%, rgba(255,255,255,.13), transparent 34%),
-    radial-gradient(circle at 82% 62%, rgba(255,255,255,.08), transparent 30%);
+    radial-gradient(circle at 18% 35%, rgba(255,122,26,.16), transparent 34%),
+    radial-gradient(circle at 82% 62%, rgba(255,255,255,.055), transparent 30%);
   animation: heroGlow 10s ease-in-out infinite alternate;
   pointer-events: none;
   z-index: 0;
@@ -331,7 +353,7 @@ section {
 
 .network-lines {
   fill: none;
-  stroke: rgba(255, 255, 255, .3);
+  stroke: rgba(255, 122, 26, .34);
   stroke-width: 1.2;
   vector-effect: non-scaling-stroke;
   transform: translate(var(--network-line-x, 0px), var(--network-line-y, 0px));
@@ -340,18 +362,18 @@ section {
 }
 
 .network-lines path:nth-child(2) {
-  stroke: rgba(255, 255, 255, .18);
+  stroke: rgba(255, 255, 255, .16);
 }
 
 .network-nodes {
-  fill: #ffffff;
-  filter: drop-shadow(0 0 5px rgba(255, 255, 255, .28));
+  fill: #ffab64;
+  filter: drop-shadow(0 0 6px rgba(255, 122, 26, .38));
   transform: translate(var(--network-node-x, 0px), var(--network-node-y, 0px));
   transition: transform 180ms ease-out;
 }
 
 .network-nodes circle:nth-child(4n) {
-  fill: #cfcfcf;
+  fill: #ffffff;
   filter: drop-shadow(0 0 5px rgba(255, 255, 255, .2));
 }
 
