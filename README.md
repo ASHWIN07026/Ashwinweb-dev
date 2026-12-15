@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 Ashwin S — Generative AI Engineer Portfolio
+# 🚀 Ashwin S — Gen AI Engineer Portfolio
 
 ### Production-Ready Portfolio built with React, Node.js, Express & Supabase
 
@@ -31,7 +31,7 @@ A modern full-stack portfolio application showcasing my projects, skills, certif
 <a href="https://ashwinweb-dev.vercel.app">
 <img
   src="docs/portfolio-preview.png"
-  alt="Ashwin S Generative AI Engineer Portfolio Preview"
+  alt="Ashwin S Gen AI Engineer Portfolio Preview"
   width="100%"
 />
 </a>
@@ -712,7 +712,7 @@ This project is available under the **MIT License**.
 
 ## Ashwin S
 
-### Generative AI Engineer • LLM Applications & RAG • Full Stack Developer
+### Gen AI Engineer • LLM Applications & RAG • Full Stack Developer
 
 Building practical applications across **Generative AI, LLM Application Development and Full Stack Engineering**.
 
