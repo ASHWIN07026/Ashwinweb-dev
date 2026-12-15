@@ -55,7 +55,7 @@ A modern full-stack portfolio application showcasing my projects, skills, certif
 
 ## 📌 Project Overview
 
-This repository contains Ashwin S's portfolio website. It presents his work as a **Gen AI Engineer focused on LLM applications and RAG**, alongside full-stack development projects, technical skills, certifications and contact information. The site uses a monochrome black-and-white interface with a pointer-responsive connected-node hero background.
+This repository contains Ashwin S's portfolio website. It presents his work as a **Gen AI Engineer focused on LLM applications and RAG**, alongside full-stack development projects, technical skills, certifications and contact information. The site uses a black, white, and orange interface with a cursor-responsive background glow and connected-node hero animation.
 
 Unlike a traditional static portfolio, this application demonstrates practical experience across the complete web-development lifecycle:
 
@@ -68,6 +68,18 @@ Unlike a traditional static portfolio, this application demonstrates practical e
 - 📱 Responsive web design
 - 🔐 Environment-based configuration
 - ☁️ Cloud deployment
+
+### AI Engineering Projects
+
+- **DocumentAI Pro:** PDF question answering, summarization, embeddings, and semantic search with Python and FastAPI.
+- **AI Malware Detection:** LightGBM classification of Windows PE files, with FastAPI and a React dashboard.
+- **AgriVision:** Crop disease detection, yield estimation, and agricultural market intelligence.
+- **Smart Civic AI:** Civic issue classification using computer vision and NLP.
+- **Deep Space Station 9 AI Assistant:** Offline FAQ retrieval using TF-IDF and cosine similarity.
+
+### AI Engineering Skills
+
+Python, FastAPI, LLM APIs, prompt engineering, RAG, embeddings, semantic search, LangChain, Hugging Face, Gemini, LLaMA 3, and NLP.
 
 The application was originally built as part of my **Web Development Internship at Thiranex** and later expanded into a production-style full-stack portfolio project.
 
@@ -145,12 +157,12 @@ Email     → EmailJS
 
 - Responsive React interface
 - Mobile, tablet and desktop support
-- Modern dark-themed UI
-- Animated visual effects
+- Black, white, and orange visual system
+- Cursor-responsive glow and connected-node background
 - Reusable React components
 - Vite-powered development
 - Responsive navigation
-- Interactive portfolio sections
+- Featured Generative AI and machine-learning projects
 
 </td>
 
