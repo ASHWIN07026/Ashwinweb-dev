@@ -178,7 +178,7 @@ function Projects() {
         #projects .section-title { text-align: center; margin-bottom: 40px; }
         #projects .section-title h2 {
           font-size: 2rem;
-          color: #00e5ff;
+          color: #ff7a1a;
           font-weight: 700;
           margin-bottom: 10px;
         }
@@ -194,18 +194,18 @@ function Projects() {
         .project-scroll-buttons button {
           width: 44px; height: 44px;
           border-radius: 50%;
-          border: 1.5px solid rgba(0, 229, 255, 0.5);
-          background: rgba(0, 229, 255, 0.08);
-          color: #00e5ff;
+          border: 1.5px solid rgba(255, 122, 26, 0.5);
+          background: rgba(255, 122, 26, 0.08);
+          color: #ff7a1a;
           font-size: 1rem;
           cursor: pointer;
           display: flex; align-items: center; justify-content: center;
           transition: all 0.3s ease;
         }
         .project-scroll-buttons button:hover {
-          background: rgba(0, 229, 255, 0.2);
-          border-color: #00e5ff;
-          box-shadow: 0 0 14px rgba(0, 229, 255, 0.3);
+          background: rgba(255, 122, 26, 0.2);
+          border-color: #ff7a1a;
+          box-shadow: 0 0 14px rgba(255, 122, 26, 0.3);
           transform: scale(1.08);
         }
 
@@ -222,7 +222,7 @@ function Projects() {
         .project-card {
           min-width: 320px; max-width: 320px;
           background: rgba(255, 255, 255, 0.03);
-          border: 1px solid rgba(0, 229, 255, 0.15);
+          border: 1px solid rgba(255, 122, 26, 0.15);
           border-radius: 16px;
           overflow: hidden;
           flex-shrink: 0;
@@ -230,8 +230,8 @@ function Projects() {
         }
         .project-card:hover {
           transform: translateY(-6px);
-          border-color: rgba(0, 229, 255, 0.4);
-          box-shadow: 0 8px 30px rgba(0, 229, 255, 0.12);
+          border-color: rgba(255, 122, 26, 0.4);
+          box-shadow: 0 8px 30px rgba(255, 122, 26, 0.12);
         }
 
         .project-image { width: 100%; height: 190px; overflow: hidden; }
@@ -258,12 +258,12 @@ function Projects() {
           white-space: nowrap; flex-shrink: 0;
         }
         .status-live {
-          background: rgba(0, 229, 100, 0.15);
-          color: #00e564; border: 1px solid rgba(0, 229, 100, 0.35);
+          background: rgba(255, 122, 26, 0.15);
+          color: #ff7a1a; border: 1px solid rgba(255, 122, 26, 0.35);
         }
         .status-active {
-          background: rgba(0, 229, 255, 0.1);
-          color: #00e5ff; border: 1px solid rgba(0, 229, 255, 0.3);
+          background: rgba(255, 122, 26, 0.1);
+          color: #ff7a1a; border: 1px solid rgba(255, 122, 26, 0.3);
         }
         .project-description {
           font-size: 0.85rem; color: #9a9a9a;
@@ -277,8 +277,8 @@ function Projects() {
         .tech-tag {
           font-size: 0.7rem; font-weight: 600;
           padding: 4px 12px; border-radius: 20px;
-          background: rgba(0, 229, 255, 0.1);
-          color: #00e5ff; border: 1px solid rgba(0, 229, 255, 0.25);
+          background: rgba(255, 122, 26, 0.1);
+          color: #ff7a1a; border: 1px solid rgba(255, 122, 26, 0.25);
         }
         .project-links { display: flex; gap: 10px; align-items: center; }
         .project-source, .project-demo {
@@ -288,25 +288,25 @@ function Projects() {
           transition: all 0.3s ease;
         }
         .project-source {
-          background: rgba(0, 229, 255, 0.1);
-          border: 1px solid rgba(0, 229, 255, 0.35);
-          color: #00e5ff;
+          background: rgba(255, 122, 26, 0.1);
+          border: 1px solid rgba(255, 122, 26, 0.35);
+          color: #ff7a1a;
         }
         .project-source:hover {
-          background: rgba(0, 229, 255, 0.22);
-          border-color: #00e5ff;
-          box-shadow: 0 0 12px rgba(0, 229, 255, 0.3);
+          background: rgba(255, 122, 26, 0.22);
+          border-color: #ff7a1a;
+          box-shadow: 0 0 12px rgba(255, 122, 26, 0.3);
           transform: scale(1.1);
         }
         .project-demo {
-          background: rgba(0, 229, 100, 0.1);
-          border: 1px solid rgba(0, 229, 100, 0.35);
-          color: #00e564;
+          background: rgba(255, 122, 26, 0.1);
+          border: 1px solid rgba(255, 122, 26, 0.35);
+          color: #ff7a1a;
         }
         .project-demo:hover {
-          background: rgba(0, 229, 100, 0.22);
-          border-color: #00e564;
-          box-shadow: 0 0 12px rgba(0, 229, 100, 0.3);
+          background: rgba(255, 122, 26, 0.22);
+          border-color: #ff7a1a;
+          box-shadow: 0 0 12px rgba(255, 122, 26, 0.3);
           transform: scale(1.1);
         }
 
