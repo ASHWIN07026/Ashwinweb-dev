@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 Ashwin S — Full Stack Developer Portfolio
+# 🚀 Ashwin S — Generative AI Engineer Portfolio
 
 ### Production-Ready Portfolio built with React, Node.js, Express & Supabase
 
@@ -9,15 +9,15 @@ A modern full-stack portfolio application showcasing my projects, skills, certif
 <br/>
 
 <a href="https://ashwinweb-dev.vercel.app">
-<img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge-LIVE_DEMO-Visit_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 <a href="https://github.com/ASHWIN07026">
-<img src="https://img.shields.io/badge/GITHUB-ASHWIN07026-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge-GITHUB-ASHWIN07026-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/ashwin-s-650b48329">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge-LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 </div>
@@ -31,7 +31,7 @@ A modern full-stack portfolio application showcasing my projects, skills, certif
 <a href="https://ashwinweb-dev.vercel.app">
 <img
   src="docs/portfolio-preview.png"
-  alt="Ashwin S Full Stack Developer Portfolio Preview"
+  alt="Ashwin S Generative AI Engineer Portfolio Preview"
   width="100%"
 />
 </a>
@@ -264,6 +264,7 @@ Email     → EmailJS
 │  • Certifications              │
 │  • Achievements                 │
 │  • Contact                      │
+│  • Footer                       │
 └────────────────┬────────────────┘
                  │
                  │ REST API
@@ -289,7 +290,7 @@ Email     → EmailJS
 
 ---
 
-# 🔗 Contact Form Flow
+## 🔗 Contact Form Flow
 
 ```text
 Visitor
@@ -316,7 +317,7 @@ This flow demonstrates **frontend-to-backend communication, API handling, databa
 
 ---
 
-# 📁 Project Structure
+## 📁 Project Structure
 
 ```text
 Ashwinweb-dev/
@@ -453,7 +454,6 @@ Then start the server:
 npm start
 ```
 
-
 # Environment Variables
 
 # Supabase
@@ -465,7 +465,6 @@ SUPABASE_KEY=your_supabase_key
 PORT=5000
 
 ---
-
 
 # 🛡️ Security Notes
 
@@ -712,9 +711,9 @@ This project is available under the **MIT License**.
 
 ## Ashwin S
 
-### Full Stack Developer • Software Engineer • AI/ML Developer
+### Generative AI Engineer • LLM Applications & RAG • Full Stack Developer
 
-Building practical applications across **Full Stack Development, Backend Engineering and Artificial Intelligence**.
+Building practical applications across **Generative AI, LLM Application Development and Full Stack Engineering**.
 
 <br/>
 
