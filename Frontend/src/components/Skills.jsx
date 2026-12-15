@@ -40,7 +40,7 @@ const skillGroups = [
       { name: "PostgreSQL", level: "Intermediate", logo: "postgresql/postgresql-original.svg" },
       { name: "Supabase", level: "Intermediate", logo: "supabase/supabase-original.svg" },
       { name: "Docker", level: "Intermediate", logo: "docker/docker-original.svg" },
-      { name: "AWS", level: "Intermediate", logo: "amazonwebservices/amazonwebservices-plain-wordmark.svg" },
+      { name: "AWS", level: "Intermediate", logo: null, iconClass: "fab fa-aws" },
       { name: "Vercel", level: "Intermediate", logo: "vercel/vercel-original.svg" },
       { name: "Git & GitHub", level: "Advanced", logo: "git/git-original.svg" },
     ],
@@ -83,7 +83,13 @@ function Skills() {
                 {group.skills.map((skill) => (
                   <div className="skill-card" key={skill.name}>
                     <span className="skill-logo-wrap">
-                      {skill.logo ? (
+                      {skill.iconClass ? (
+                        <i
+                          className={skill.iconClass}
+                          aria-hidden="true"
+                          style={{ fontSize: 34, color: "#ff9900" }}
+                        />
+                      ) : skill.logo ? (
                         <img src={`https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${skill.logo}`} alt="" loading="lazy" />
                       ) : (
                         <span className="skill-logo-fallback" aria-hidden="true">
