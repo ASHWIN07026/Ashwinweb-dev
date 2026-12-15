@@ -25,10 +25,10 @@ function Hero() {
     <section id="home" className="hero">
       <div className="container">
         <div className="hero-content">
-        <span className="hero-badge">Open to Generative AI &amp; Full Stack roles</span>
+        <span className="hero-badge">Open to Gen AI &amp; Full Stack roles</span>
           <h1>Hi, I'm Ashwin S</h1>
 
-          <h2>Generative AI Engineer</h2>
+          <h2>Gen AI Engineer</h2>
 
           <p>
             LLM Applications | RAG | AI Engineer | Full Stack Developer
