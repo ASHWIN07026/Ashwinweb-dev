@@ -312,10 +312,52 @@ section {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 30% 40%, rgba(0,212,255,.15), transparent 35%),
-    radial-gradient(circle at 70% 70%, rgba(0,255,136,.12), transparent 35%);
-  animation: heroGlow 8s ease-in-out infinite alternate;
+    radial-gradient(circle at 18% 35%, rgba(0,212,255,.13), transparent 34%),
+    radial-gradient(circle at 82% 62%, rgba(255,93,93,.08), transparent 30%);
+  animation: heroGlow 10s ease-in-out infinite alternate;
   pointer-events: none;
+  z-index: 0;
+}
+
+.hero-network {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  opacity: .54;
+}
+
+.network-lines {
+  fill: none;
+  stroke: rgba(0, 212, 255, .34);
+  stroke-width: 1.2;
+  vector-effect: non-scaling-stroke;
+  animation: network-shift 18s ease-in-out infinite alternate;
+}
+
+.network-lines path:nth-child(2) {
+  stroke: rgba(255, 113, 113, .28);
+}
+
+.network-nodes {
+  fill: #91eaff;
+  filter: drop-shadow(0 0 5px rgba(0, 212, 255, .48));
+}
+
+.network-nodes circle:nth-child(4n) {
+  fill: #ff9b9b;
+  filter: drop-shadow(0 0 5px rgba(255, 113, 113, .42));
+}
+
+@keyframes network-shift {
+  from { opacity: .62; transform: translate3d(-4px, 3px, 0); }
+  to { opacity: 1; transform: translate3d(4px, -3px, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .network-lines { animation: none; }
 }
 
 @keyframes heroGlow {
