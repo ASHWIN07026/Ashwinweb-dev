@@ -208,7 +208,7 @@ function Contact() {
                   height="20"
                   viewBox="0 0 24 24"
                   xmlns="http://www.w3.org/2000/svg"
-                  fill="#1dbf73"
+                  fill="#ff7a1a"
                   aria-hidden="true"
                 >
                   <path d="M10.5 5.5a1.5 1.5 0 0 1 1.5-1.5h1v2h2v2h-2v8h-2V8H9V6h1.5V5.5z" />
