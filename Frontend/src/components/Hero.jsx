@@ -5,7 +5,7 @@ function FiverrIcon() {
         width: "20px",
         height: "20px",
         borderRadius: "50%",
-        background: "#1dbf73",
+        background: "#ffffff",
         color: "#fff",
         display: "flex",
         alignItems: "center",
@@ -21,8 +21,32 @@ function FiverrIcon() {
 }
 
 function Hero() {
+  const moveNetwork = (event) => {
+    if (event.pointerType && event.pointerType !== "mouse") return;
+
+    const bounds = event.currentTarget.getBoundingClientRect();
+    const x = (event.clientX - bounds.left) / bounds.width - 0.5;
+    const y = (event.clientY - bounds.top) / bounds.height - 0.5;
+    const network = event.currentTarget.querySelector(".hero-network");
+
+    if (!network) return;
+    network.style.setProperty("--network-line-x", String(x * 12) + "px");
+    network.style.setProperty("--network-line-y", String(y * 8) + "px");
+    network.style.setProperty("--network-node-x", String(x * 24) + "px");
+    network.style.setProperty("--network-node-y", String(y * 16) + "px");
+  };
+
+  const resetNetwork = (event) => {
+    const network = event.currentTarget.querySelector(".hero-network");
+    if (!network) return;
+    network.style.setProperty("--network-line-x", "0px");
+    network.style.setProperty("--network-line-y", "0px");
+    network.style.setProperty("--network-node-x", "0px");
+    network.style.setProperty("--network-node-y", "0px");
+  };
+
   return (
-    <section id="home" className="hero">
+    <section id="home" className="hero" onPointerMove={moveNetwork} onPointerLeave={resetNetwork}>
       <svg
         className="hero-network"
         viewBox="0 0 1440 900"
