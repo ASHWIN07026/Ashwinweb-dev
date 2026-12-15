@@ -93,7 +93,7 @@ function Hero() {
             <a href="#projects" className="btn btn-primary">View My Work</a>
             <a href="#contact" className="btn btn-secondary">Get In Touch</a>
             <a
-              href="https://drive.google.com/file/d/1caix0rlT6KY7Z9mOiIXio1Q_zVQJBd3R/view?usp=sharing"
+              href="https://drive.google.com/file/d/1caix0rlT6KY7Z9mOiIXio1Q_zVQJBd3R/view?usp=drive_link"
               className="btn btn-tertiary"
               target="_blank"
               rel="noopener noreferrer"
